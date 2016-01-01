@@ -9,4 +9,4 @@ Configuration in openhab.cfg:
     #helios:unit=180
     #helios:startAddress=1
 
-Folder _release contains the JAR of the actual plugin. It also contains sample configuration files (items, sitemap, ...) based on my personal configuration.
+Folder `_release` contains the JAR of the actual plugin. It also contains sample configuration files (items, sitemap, ...) based on my personal configuration.
