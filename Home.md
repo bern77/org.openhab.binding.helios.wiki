@@ -17,7 +17,7 @@ Folder `_release` contains the JAR of the actual plugin. It also contains sample
 
 Bindings are specified based on the following simple syntax:
 
-    { helios="<variable-name>"}
+    { helios="<variable-name>" }
 
 See the following table for the supported variables:
 
