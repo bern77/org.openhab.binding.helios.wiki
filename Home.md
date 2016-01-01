@@ -21,7 +21,7 @@ Bindings are specified based on the following simple syntax:
 
 See the following table for the supported variables:
 
-| Description | Access | Type | Count | Variable | Min Value | Max Value |
+| Variable Name | Access | Type | Count | Variable | Min Value | Max Value |
 | --- | --- | --- | --- | --- | --- | --- |
 | article_description | RW | Char[31] | 20 | v00000 | - | - |
 | ref_no | RW | Char[16] | 12 | v00001 | - | - |
