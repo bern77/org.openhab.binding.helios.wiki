@@ -1,6 +1,7 @@
 #Helios Binding for Modbus TCP#
 
 Configuration in openhab.cfg:
+
     ############################### Helios Binding ########################################
     #
     helios:host=<ip-address>
